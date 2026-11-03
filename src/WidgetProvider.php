@@ -4,11 +4,23 @@ namespace CodeHqDk\MyDashboard\Interfaces;
 
 interface WidgetProvider
 {
-    public function returnWidgetType(): WidgetType;
+    /**
+     * @return class-string
+     */
+    public function returnWidgetType(): string;
 
-    public function returnWidgetView(): WidgetTypeView;
+    /**
+     * @return class-string
+     */
+    public function returnWidgetView(): string;
 
-    public function returnWidgetSettings(): WidgetTypeSettings;
+    /**
+     * @return class-string
+     */
+    public function returnWidgetSettings(): string;
 
-    public function returnWidgetFormView(): WidgetTypeFormView;
+    /**
+     * @return class-string
+     */
+    public function returnWidgetFormView(): string;
 }
