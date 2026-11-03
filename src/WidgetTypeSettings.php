@@ -4,11 +4,9 @@ namespace CodehqDk\MyDashboard\Interfaces;
 
 use JsonSerializable;
 
-interface WidgetTypeSettings
+interface WidgetTypeSettings extends JsonSerializable
 {
     public static function fromArray(array $data): self;
-
-    // public function jsonSerialize(): array;
 
     public function getSetupHelperText(): string;
 }

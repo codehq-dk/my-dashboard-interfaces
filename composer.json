@@ -13,5 +13,7 @@
             "name": "Jesper Østergaard Jensen"
         }
     ],
-    "require": {}
+    "require": {
+        "psr/container": "^2.0"
+    }
 }
