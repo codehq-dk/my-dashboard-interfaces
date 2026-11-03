@@ -1,6 +1,6 @@
 <?php
 
-namespace CodehqDk\MyDashboard\Interfaces;
+namespace CodeHqDk\MyDashboard\Interfaces;
 
 use Psr\Container\ContainerInterface;
 

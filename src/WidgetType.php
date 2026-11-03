@@ -1,6 +1,6 @@
 <?php
 
-namespace CodeHqDk\MyDashboard\Widget\Type;
+namespace CodeHqDk\MyDashboard\Interfaces;
 
 interface WidgetType
 {

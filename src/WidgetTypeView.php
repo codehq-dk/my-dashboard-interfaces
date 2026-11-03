@@ -1,13 +1,18 @@
 <?php
 
-namespace CodeHqDk\MyDashboard\Widget\Type;
-
-use CodeHqDk\MyDashboard\Layout\Slot\LayoutSlotModel;
-use CodeHqDk\MyDashboard\Widget\Settings\WidgetTypeSettings;
+namespace CodeHqDk\MyDashboard\Interfaces;
 
 interface WidgetTypeView
 {
-    public function setLayoutSlot(LayoutSlotModel $layout_slot): void;
-
     public function getSettings(): ?WidgetTypeSettings;
+
+    /**
+     * Extend WidgetTypeBaseView to get default implementation of this method
+     */
+    public function getHelper(): WidgetTypeViewHelperInterface;
+
+    /**
+     * Extend WidgetTypeBaseView to get default implementation of this method
+     */
+    public function setHelper(WidgetTypeViewHelperInterface $helper): void;
 }

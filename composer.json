@@ -5,7 +5,7 @@
     "license": "MIT",
     "autoload": {
         "psr-4": {
-            "CodehqDk\\MyDashboard\\Interfaces\\": "src/"
+            "CodeHqDk\\MyDashboard\\Interfaces\\": "src/"
         }
     },
     "authors": [

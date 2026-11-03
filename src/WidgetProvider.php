@@ -1,10 +1,6 @@
 <?php
 
-namespace CodehqDk\MyDashboard\Interfaces;
-
-use CodeHqDk\MyDashboard\Widget\Type\WidgetType;
-use CodeHqDk\MyDashboard\Widget\Type\WidgetTypeFormView;
-use CodeHqDk\MyDashboard\Widget\Type\WidgetTypeView;
+namespace CodeHqDk\MyDashboard\Interfaces;
 
 interface WidgetProvider
 {
