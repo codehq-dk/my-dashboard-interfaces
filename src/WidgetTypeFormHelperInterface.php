@@ -15,4 +15,6 @@ interface WidgetTypeFormHelperInterface
     public function getDesignHeader(): string;
 
     public function getTypeSpecificSettings(): ?WidgetTypeSettings;
+
+    public function getWidgetFormPostUrl(): string;
 }
