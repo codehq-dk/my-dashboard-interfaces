@@ -5,6 +5,16 @@ namespace CodeHqDk\MyDashboard\Interfaces;
 interface WidgetProvider
 {
     /**
+     * E.g. codehq-dk
+     */
+    public function returnComposerPackageVendorName(): string;
+
+    /**
+     * E.g. my-dashboard-interfaces
+     */
+    public function returnComposerPackageName(): string;
+
+    /**
      * @return class-string
      */
     public function returnWidgetType(): string;
