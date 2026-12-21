@@ -17,4 +17,6 @@ interface WidgetTypeFormHelperInterface
     public function getTypeSpecificSettings(): ?WidgetTypeSettings;
 
     public function getWidgetFormPostUrl(): string;
+
+    public function setReferrer(string $referrer): void;
 }
