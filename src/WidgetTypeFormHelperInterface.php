@@ -19,4 +19,6 @@ interface WidgetTypeFormHelperInterface
     public function getWidgetFormPostUrl(): string;
 
     public function setReferrer(string $referrer): void;
+
+    public function getWidgetTypeIconUrl(WidgetType $widget_type): string;
 }

@@ -3,6 +3,11 @@
 
 --------------------
 
+## Version 4.0.0
+31-12-2026
+### Changes
+* __Breaking change__: `WidgetTypeFormHelperInterface` now require new method `getWidgetTypeIconUrl`
+
 ## Version 3.0.0
 22-12-2026
 ### Changes
